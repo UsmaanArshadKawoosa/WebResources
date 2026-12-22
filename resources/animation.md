@@ -204,3 +204,12 @@ Animation libraries, interaction patterns, and motion resources for the web.
 
 [Visit](https://openmotion.design/)
 
+### WebGPU storm clouds
+
+> Draw storm clouds and lightning on a canvas with WebGPU. Pause the demo to inspect the WGSL shaders.
+
+**Tags:** Animation · Backgrounds · Interactive · Open Source
+
+**Type:** Library
+
+[Visit](https://anriku-ventures.github.io/webgpu-storm-clouds/) · [GitHub](https://github.com/anriku-ventures/webgpu-storm-clouds)
