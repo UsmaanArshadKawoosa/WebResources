@@ -1502,5 +1502,28 @@
             "TypeScript",
             "Next.js"
         ]
+    },
+    {
+        "name": "WebGPU storm clouds",
+        "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+        "category": "Animation & Interaction",
+        "subcategory": "Animation Libraries",
+        "tags": [
+            "Animation",
+            "Backgrounds",
+            "Interactive",
+            "Open Source"
+        ],
+        "description": "Draw storm clouds and lightning on a canvas with WebGPU. Pause the demo to inspect the WGSL shaders.",
+        "type": "Library",
+        "open_source": true,
+        "free": true,
+        "technology": [
+            "JavaScript",
+            "WebGPU",
+            "WGSL"
+        ],
+        "github": "https://github.com/anriku-ventures/webgpu-storm-clouds",
+        "license": "MIT"
     }
 ]
